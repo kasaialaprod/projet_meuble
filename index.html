@@ -11,7 +11,10 @@
 
       <header role="banner">
             <div class="container bar" aria-label="En-tête">
-                  <div class="brand" aria-label="Nom du site">Meubley</div>
+                  <div class="logo" aria-hidden="true">
+                        <img src="asset/image/logo_meubly.webp" alt="Logo Meubly"/>
+                        </div>
+                  <div class="brand" aria-label="Nom du site">Meubly</div>
                   <nav aria-label="Navigation principale">
                         <ul role="list">
                               <li><a href="#presentation">Présentation</a></li>
@@ -143,10 +146,7 @@
                                     <label for="message">Message *</label>
                                     <textarea id="message" name="message" required></textarea>
                               </div>
-                              <p class="hint" id="hint-contact">Ce formulaire est un gabarit HTML. Branchez-le à votre
-                                    traitement côté serveur.</p>
-                              <button type="submit"
-                                    style="appearance:none;border:0;background:var(--accent);color:#fff;padding:.8rem 1rem;border-radius:12px;font-weight:700;cursor:pointer">Envoyer</button>
+                              <button type="submit" id="submit-btn">Envoyer</button>
                         </form>
                   </div>
             </section>
@@ -181,3 +181,4 @@
       </footer>
 </body>
 </html>
+

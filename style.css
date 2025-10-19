@@ -17,6 +17,11 @@ body {
       background: #FFFFFF
 }
 
+.logo{
+      height: 120px;
+      width: 120px;
+}
+
 img {
       max-width: 100%;
       display: block;
@@ -269,10 +274,6 @@ textarea {
       min-height: 120px
 }
 
-.hint {
-      font-size: .9rem;
-      color: var(--muted)
-}
 
 /* ===== FAQ ===== */
 details {
@@ -294,6 +295,17 @@ summary {
 
 summary::-webkit-details-marker {
       display: none
+}
+
+#submit-btn{
+      text-decoration: none ;
+      border: 0 ;
+      background: #547D57;
+      color:#fff;
+      padding:.8rem 1rem;
+      border-radius:12px;
+      font-weight:700;
+      cursor: "pointer"
 }
 
 /* ===== Footer ===== */
